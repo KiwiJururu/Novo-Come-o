@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Novo Começo</title>
+  <base href="../" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <video id="bgVideo" class="bg-video" src="assets/video/background.mp4" autoplay muted loop playsinline></video>
+  <div class="dark-vignette"></div>
+  <div class="fog"></div>
+  <div class="grain"></div>
+  <div class="scanline"></div>
+  <div class="stage">
+    <section id="startPanel" class="start-panel">
+      <h1 id="startTitle" class="start-title">Você ouve um chamado.</h1>
+      <p id="startSubtitle" class="start-subtitle">Você o atende?</p>
+      <button id="startButton" class="start-button">sim</button>
+    </section>
+    <section id="lockedPanel" class="locked-panel hidden">
+      <h1 class="start-title">ACESSO NEGADO</h1>
+      <p>Esta página não reconhece sua chave.</p>
+      <form id="accessForm">
+        <input id="accessInput" class="access-input" placeholder="chave" autocomplete="off" />
+        <button class="start-button" type="submit">Entrar</button>
+      </form>
+    </section>
+    <section id="usedPanel" class="used-panel hidden">
+      <h1 class="start-title">REGISTRO CONCLUÍDO</h1>
+      <p>A resposta desta existência já foi registrada neste dispositivo.</p>
+      <button id="resetLocal" class="reset-button">Resetar teste local</button>
+    </section>
+    <section id="dialoguePanel" class="dialogue-panel hidden" aria-live="polite">
+      <div id="textbox" class="textbox"></div>
+      <form id="answerForm" class="answer-area hidden">
+        <label class="answer-label" for="answerInput">Sua ordem para o novo mundo:</label>
+        <textarea id="answerInput" class="answer-input" maxlength="700" autocomplete="off" placeholder="Digite sua ordem..."></textarea>
+        <div class="input-footer">
+          <span id="status" class="status" aria-live="polite"></span>
+          <button class="submit-button" type="submit">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </div>
+  <div id="flashWord" class="flash-word"></div>
+  <div id="whiteout" class="whiteout"></div>
+  <div id="finalScreen" class="final-screen"><img id="finalImage" class="final-image" alt="Imagem final" /><div id="finalCaption" class="final-caption"></div></div>
+  <div id="glitchLayer" class="glitch-layer"></div>
+  <script src="config.js"></script>
+  <script>window.PLAYER_ID = "gabriel";</script>
+  <script src="script.js"></script>
+</body>
+</html>
